@@ -1,0 +1,6 @@
+{
+  "name": "OVIRA PAINTS",
+  "description": "Colours That Bring Life to Every Wall. Explore interior and exterior paints, decorative textures, an interactive colour studio, and virtual room visualizer by OVIRA PAINTS.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
